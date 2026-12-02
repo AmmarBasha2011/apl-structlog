@@ -1,0 +1,20 @@
+{
+  "name": "structlog",
+  "package": "structlog",
+  "version": "1.0.0",
+  "title": "مكتبة structlog — تسجيل سجلات مهيكلة للغة APL",
+  "description": "تسجيل سجلات مهيكلة. كلمات عربية للغة APL تلف حزمة structlog.",
+  "entry": "structlog_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "structlog"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "structlog"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-structlog"
+}
